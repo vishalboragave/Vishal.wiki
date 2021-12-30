@@ -11,7 +11,7 @@ Introduction
        
        Name:Vibha Hiremath
        Hobbies;listening to music,reading novels,etc
-   ![](https://images.app.goo.gl/VHmL4TDi7CJhWAEU7)
+   
 * TEAM INFORMATION
 
 |SL.NO|STUDENT NAME|ADDRESS|
@@ -20,8 +20,14 @@ Introduction
 |2|Prabhu|dharwad|
 |3|Rakshita|mk|
 |4|Vibha|hiremath|
+
+# photo
+
+
+![](https://nie.ac.in/wp-content/uploads/2019/02/banner-2-1.jpg)
+
       
-    
+ 
       
 
 
