@@ -21,7 +21,7 @@ Introduction
 |3|Rakshita|mk|
 |4|Vibha|hiremath|
       
-  ![.](https://images.app.goo.gl/KBKEETJHhCsuA1do7)*     
+    
       
 
 
