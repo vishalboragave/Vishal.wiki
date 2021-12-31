@@ -1,16 +1,16 @@
 Introduction
 
        Name:Vishal BORAGAVE 
-       Hobbies:playing chess
+       Hobbies:playing chess.
 
        Name:prabhu Dharwad 
-       Hobbies: riding, traveling
+       Hobbies: riding, traveling.
     
        Name:Rakshita MK
-       Hobbies:dancing
+       Hobbies:dancing.
        
        Name:Vibha Hiremath
-       Hobbies;listening to music,reading novels,etc
+       Hobbies;listening to music.
    
 * TEAM INFORMATION
 
